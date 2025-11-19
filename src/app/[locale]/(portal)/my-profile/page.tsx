@@ -658,13 +658,13 @@ const MyProfile: FC = () => {
               </div>
             </TabPane>
           )}
-          <TabPane tab={t(tabKeys.tabReport)} key={tabKeys.tabReport}>
+          {/* <TabPane tab={t(tabKeys.tabReport)} key={tabKeys.tabReport}>
             <DomDomReport
               tabActive={selectedIndex}
               tabKey={tabKeys.tabReport}
               myProfile={myProfile}
             />
-          </TabPane>
+          </TabPane> */}
         </Tabs>
       </div>
 

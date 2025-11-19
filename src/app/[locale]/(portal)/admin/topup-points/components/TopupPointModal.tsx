@@ -1,7 +1,7 @@
 'use client';
 import apiPaymentService from '@/apiServices/externalApiServices/apiPaymentService';
 import SystemConfigFeeService from '@/apiServices/externalApiServices/systemConfigFeeServices';
-import logoHT from '@/assets/icon/logo-hungthai.svg';
+import logoHT from '@/assets/images/common/logo_primary_01.svg';
 import FormFloatNumber from '@/components/FormInput/formNumber';
 import FormFloatSelect from '@/components/FormInput/formSelect/Index';
 import FormFloatInputArea from '@/components/FormInput/formTextArea';
@@ -325,7 +325,7 @@ const TopupPointModal: React.FC<TopupModalProps> = ({ isVisible, closeModal }) =
                 ]) && (
                   <Button
                     loading={isPending}
-                    className={`ml-2 !bg-portal-primaryButtonAdmin text-sm !text-portal-black`}
+                    className={`ml-2 !bg-portal-primaryButtonAdmin text-sm !text-white`}
                     onClick={handleTopup}
                   >
                     {comm('Payment')}

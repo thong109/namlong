@@ -1,6 +1,6 @@
 'use client';
 import IconPerson from '@/assets/icon/icon-person-header.svg';
-import logoHT from '@/assets/icon/logo-hungthai.svg';
+import logoHT from '@/assets/images/common/logo_primary_01.svg';
 import { NAVIGATION } from '@/data/navigation';
 import useAllSettingLandingPage from '@/hooks/useAllSettingLandingPage';
 import { listRouterPortal } from '@/libs/appconst';

@@ -448,7 +448,7 @@ const BuyPushPackageModal: React.FC<BuyPackageModalProps> = ({ isVisible, closeM
                       {allowTopup && (
                         <Button
                           loading={isPending}
-                          className={`ml-2 !bg-portal-primaryButtonAdmin text-sm !text-portal-black`}
+                          className={`ml-2 !bg-portal-primaryButtonAdmin text-sm !text-white`}
                           onClick={handleTopup}
                         >
                           {comm('topupAmount', {
@@ -463,7 +463,7 @@ const BuyPushPackageModal: React.FC<BuyPackageModalProps> = ({ isVisible, closeM
                     <Button
                       loading={isPending}
                       disabled={enumPackage === 0 || isWaringWallet}
-                      className={`ml-2 !bg-portal-primaryButtonAdmin text-sm !text-portal-black`}
+                      className={`ml-2 !bg-portal-primaryButtonAdmin text-sm !text-white`}
                       onClick={handlePayment}
                     >
                       {comm('Payment')}
@@ -672,7 +672,7 @@ const BuyPushPackageModal: React.FC<BuyPackageModalProps> = ({ isVisible, closeM
                       {allowTopup && (
                         <Button
                           loading={isPending}
-                          className={`mt-1 w-full !bg-portal-primaryButtonAdmin text-sm !text-portal-black lg:w-fit`}
+                          className={`mt-1 w-full !bg-portal-primaryButtonAdmin text-sm !text-white lg:w-fit`}
                           onClick={handleTopup}
                         >
                           {comm('topupAmount', {
@@ -687,7 +687,7 @@ const BuyPushPackageModal: React.FC<BuyPackageModalProps> = ({ isVisible, closeM
                     <Button
                       loading={isPending}
                       disabled={enumPackage === 0 || isWaringWallet}
-                      className={`mt-1 w-full !bg-portal-primaryButtonAdmin text-sm !text-portal-black lg:w-fit`}
+                      className={`mt-1 w-full !bg-portal-primaryButtonAdmin text-sm !text-white lg:w-fit`}
                       onClick={handlePayment}
                     >
                       {comm('Payment')}

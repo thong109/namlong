@@ -1,6 +1,6 @@
 'use client';
 import apiTopupService from '@/apiServices/externalApiServices/apiTopupService';
-import logoHT from '@/assets/icon/logo-hungthai.svg';
+import logoHT from '@/assets/images/common/logo_primary_01.svg';
 import cardATM from '@/assets/images/cardATM.svg';
 import cardQR from '@/assets/images/cardQR.svg';
 import cardQuocTe from '@/assets/images/cardQuocte.svg';
@@ -344,7 +344,7 @@ const TopupModal = ({ isVisible, closeModal, formRef }) => {
                   </Button>
                   <Button
                     loading={isPending}
-                    className={`ml-2 !bg-portal-primaryButtonAdmin text-sm !text-portal-black`}
+                    className={`ml-2 !bg-portal-primaryButtonAdmin text-sm !text-white`}
                     onClick={handleTopup}
                   >
                     {comm('Payment')}
@@ -507,7 +507,7 @@ const TopupModal = ({ isVisible, closeModal, formRef }) => {
                   </Button>
                   <Button
                     loading={isPending}
-                    className={`ml-2 !bg-portal-primaryButtonAdmin text-sm !text-portal-black`}
+                    className={`ml-2 !bg-portal-primaryButtonAdmin text-sm !text-white`}
                     onClick={handleTopup}
                   >
                     {comm('Payment')}

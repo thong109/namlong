@@ -26,7 +26,7 @@ const PropertyItem: React.FC<PropertyItemProps> = ({
         })}
       >
         <div className="absolute left-1/2 top-1/2 size-1/2 -translate-x-1/2 -translate-y-1/2 transform">
-          <Image src={image} className={clsx('', { 'filter invert brightness-100': selected === false })} alt="property-image" fill />
+          <Image src={image} className={`filter ${selected === true ? 'brightness-0 invert' : 'brightness-0'}`} alt="property-image" fill />
         </div>
       </div>
       <div
