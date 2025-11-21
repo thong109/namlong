@@ -92,7 +92,7 @@ const ModalChangePassword = ({ visible, handleCanncel }: any) => {
 
           <button
             key="submit"
-            className="rounded-xl border border-[#FFD14B] bg-[#ffffff] px-10 py-2 font-medium text-[#FFD14B]"
+            className="rounded-xl border border-[#982220] bg-[#ffffff] px-10 py-2 font-medium text-[#982220]"
             onClick={handleChangePassword}
           >
             <label>{t('EcomMyProfilePageDetailChangePassword')}</label>

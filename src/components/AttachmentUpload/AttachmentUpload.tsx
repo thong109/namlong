@@ -119,7 +119,7 @@ const AttachmentUpload = React.forwardRef<HTMLInputElement, InputProps>(
         </div>
         <div className="col-span-12 grid grid-cols-6 gap-1">
           <div className="col-span-6 lg:col-span-6">
-            <span className="text-xs font-bold text-[#FFD14B]">{title}</span>
+            <span className="text-xs font-bold text-[#982220]">{title}</span>
           </div>
           <div className="col-span-6 lg:col-span-6">
             {imagesUrl &&

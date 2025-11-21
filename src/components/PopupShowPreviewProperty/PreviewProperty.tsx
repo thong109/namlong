@@ -238,7 +238,7 @@ const PreviewProperty = ({ visible, idProperty, handleOk, handleCanncel, role }:
                               </div>
                             </div>
 
-                            <div className="z-0 mt-[14px] text-[24px] font-semibold !text-[#FFD14B]">
+                            <div className="z-0 mt-[14px] text-[24px] font-semibold !text-[#982220]">
                               <NumberFormatPrice
                                 value={
                                   locale == 'vi'
@@ -634,7 +634,7 @@ const PreviewProperty = ({ visible, idProperty, handleOk, handleCanncel, role }:
                     </div>
                   </div>
                 </div>
-                <div className="mt-[5px] flex justify-end font-semibold !text-[#FFD14B] text-[18`px]">
+                <div className="mt-[5px] flex justify-end font-semibold !text-[#982220] text-[18`px]">
                   <NumberFormatPrice
                     value={locale == 'vi' ? property?.priceVnd : property?.priceUsd}
                     className=""

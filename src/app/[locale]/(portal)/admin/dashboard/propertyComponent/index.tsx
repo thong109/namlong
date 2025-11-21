@@ -967,7 +967,7 @@ const PropertyDashBoard: FC = () => {
                 </label>
               </div>
               {propertyWithType?.map((item) => (
-                <div className="col-span-2 rounded-xl bg-[#FFD14B] p-2">
+                <div className="col-span-2 rounded-xl bg-[#982220] p-2">
                   <div className="text-sm font-medium">{item?.type}</div>
                   <div className="py-1 text-3xl">{item?.total}</div>
                   <div className="flex items-center text-[#2FA84F]">

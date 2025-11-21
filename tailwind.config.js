@@ -56,7 +56,7 @@ module.exports = {
           blue50: '#E2EEFE',
           black: '#111820',
           yellow: {
-            DEFAULT: '#FFD14B',
+            DEFAULT: '#982220',
             1: '#FBE5AB',
             2: '#FCF4DD',
           },

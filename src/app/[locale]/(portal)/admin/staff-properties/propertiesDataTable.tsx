@@ -198,7 +198,7 @@ const PropertiesDataTableForStaff: React.FunctionComponent = () => {
       case PropertyStatus.Draft: {
         textColor = 'text-[#0C1419]'; //đen
         backgroundColor = 'bg-transparent';
-        borderColor = 'border-[#FFD14B]';
+        borderColor = 'border-[#982220]';
         break;
       }
       case PropertyStatus.WaitingForApproval: {

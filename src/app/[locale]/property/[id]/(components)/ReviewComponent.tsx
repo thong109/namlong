@@ -208,9 +208,9 @@ const ReviewComponent = ({ data }: any) => {
               <div className="flex justify-between custom-progress" key={(index+1)}>
                 <div className="text-[14px]">{t(item.name)}</div>
                 <Progress
-                  strokeColor={'#FFD14B'}
+                  strokeColor={'#982220'}
                   trailColor={'#E6E9EC'}
-                  success={{ strokeColor: '#FFD14B' }}
+                  success={{ strokeColor: '#982220' }}
                   className="!w-[50%] !text-primaryColor"
                   format={percent => {
                     return item.point;

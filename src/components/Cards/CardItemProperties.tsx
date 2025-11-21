@@ -183,7 +183,7 @@ const CardItemProperties: FC<CardItemPropertiesProps> = ({
         <div className="flex h-full items-center justify-center px-3">
           <div className="flex w-full items-center justify-between">
             <div>
-              <div className="text-base font-semibold text-[#FFD14B]">
+              <div className="text-base font-semibold text-[#982220]">
                 <NumberFormatPrice
                   localeParams="vi"
                   value={

@@ -50,6 +50,11 @@ const FormFloatSelect = ({
             optionFilterProp="children"
             options={options}
             filterOption={filterOption ? filterOptions : false}
+            classNames={{
+              popup: {
+                root: '!z-[99999]'
+              }
+            }}
           />
         </Form.Item>
       </div>

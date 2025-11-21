@@ -12,7 +12,7 @@ const IconLadder: FC<{ className?: string }> = ({ className }) => {
     >
       <path
         d="M0 19V17H3.5V12.5H8V8H12.5V3.5H17V0H19V5.5H14.5V10H10V14.5H5.5V19H0Z"
-        fill="#FFD14B"
+        fill="#982220"
       />
     </svg>
   );

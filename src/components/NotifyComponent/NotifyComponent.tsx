@@ -114,7 +114,7 @@ const NotifyComponent: FC = () => {
       case NotifyType.CREATE_SITEVISIT_CUSTOMER:
       case NotifyType.LISTING_TAKEDOWN_OWNER:
       default: {
-        textColor = 'text-[#FFD14B]';
+        textColor = 'text-[#982220]';
         backgroundColor = 'bg-portal-primaryLiving';
 
         break;

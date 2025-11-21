@@ -189,7 +189,22 @@ const RolesPage: React.FC = () => {
               </div>
             </div>
             <div className="hidden w-[5%] group-hover:block">
-              <Dropdown trigger={['click']} overlay={<Menu></Menu>} placement="bottomLeft">
+              <Dropdown trigger={['click']}
+                menu={{
+                  items: [
+                    {
+                      key: 'edit',
+                      label: 'Edit',
+                      onClick: () => onEdit(item.id),
+                    },
+                    {
+                      key: 'delete',
+                      label: 'Delete',
+                      onClick: () => console.log('Delete'),
+                    },
+                  ],
+                }}
+                placement="bottomLeft">
                 <button className="self-center">{moreActionIcon}</button>
               </Dropdown>
             </div>
@@ -287,13 +302,13 @@ const RolesPage: React.FC = () => {
               appPermissions.portal_roles.insert,
               appPermissions.portal_roles.admin,
             ]) && (
-              <ButtonPrimary
-                size="middle"
-                icon={plusIcon}
-                text={comm('AddNew')}
-                onClick={() => push(`/admin/quan-ly-phan-quyen/${'add-new'}`)}
-              />
-            )}
+                <ButtonPrimary
+                  size="middle"
+                  icon={plusIcon}
+                  text={comm('AddNew')}
+                  onClick={() => push(`/admin/quan-ly-phan-quyen/${'add-new'}`)}
+                />
+              )}
           </div>
         </div>
       </div>

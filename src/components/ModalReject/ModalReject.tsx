@@ -34,10 +34,10 @@ const ModalReject = ({ name, form, visible, handleOk, handleCanncel }: any) => {
 
           <button
             key="submit"
-            className="ml-1 border-x border-y border-[#FFD14B] bg-[#F6B6B6] px-10 py-3"
+            className="ml-1 border-x border-y border-[#982220] bg-[#F6B6B6] px-10 py-3"
             onClick={handleOk}
           >
-            <label className="text-[#FFD14B]">{t('reject')}</label>
+            <label className="text-[#982220]">{t('reject')}</label>
           </button>
         </div>,
       ]}

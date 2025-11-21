@@ -1140,7 +1140,7 @@ const ListingDetailPageClient = ({ params }: { params: { id: string } }) => {
       case PropertyStatus.Draft: {
         textColor = 'text-[#0C1419]'; //đen
         backgroundColor = 'bg-transparent';
-        borderColor = 'border-[#FFD14B] border ';
+        borderColor = 'border-[#982220] border ';
         break;
       }
       case PropertyStatus.WaitingForApproval: {

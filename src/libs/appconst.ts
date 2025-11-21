@@ -337,7 +337,7 @@ export const listStatusInquiry = [
   {
     name: 'EcomTicketManagementDetailPageDetailDropped',
     nameValue: 'Dropped',
-    classCode: 'text-[#FFD14B] bg-portal-primaryLiving p-2 rounded-lg',
+    classCode: 'text-[#982220] bg-portal-primaryLiving p-2 rounded-lg',
   },
   {
     name: 'EcomTicketManagementDetailPageDetailClosed',
@@ -795,8 +795,8 @@ export const statusCommentMember = { waitingForApproval: 0, approval: 1, rejecte
 
 export const listStatusComment: CommentStatusModel[] = [
   { id: 0, name: 'EcomCommentStatusWaitingForApproval', color: '#E2EEFE', textColor: '#1178F5' },
-  { id: 1, name: 'EcomCommentStatusApproval', color: '#FFD14B', textColor: '#27AE60' },
-  { id: 99, name: 'EcomCommentStatusRejected', color: '#FFD14B', textColor: '#FFD14B' },
+  { id: 1, name: 'EcomCommentStatusApproval', color: '#982220', textColor: '#27AE60' },
+  { id: 99, name: 'EcomCommentStatusRejected', color: '#982220', textColor: '#982220' },
 ];
 
 export const typeInquiry = { myInquiry: 0, inquiryForMe: 1 };
@@ -1012,7 +1012,7 @@ export const appPermissions = {
 export const timeOut = 400;
 
 export const listColorChart = [
-  '#FFD14B',
+  '#982220',
   '#27AE60',
   '#2D9CDB',
   '#D3A429',
